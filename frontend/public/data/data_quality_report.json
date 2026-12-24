@@ -1,0 +1,16 @@
+{
+  "source_dataset": "freshretailnet50k",
+  "date_min": "2024-03-28",
+  "date_max": "2024-06-25",
+  "n_days": 90,
+  "n_cities": 1,
+  "n_stores": 3,
+  "n_skus": 120,
+  "original_rows": 29340,
+  "clean_rows": 29340,
+  "duplicates_removed": 0,
+  "nulls_before": 29340,
+  "nulls_after": 29340,
+  "stockout_rate_ge_6h": 0.306305385139741,
+  "any_stockout_rate_gt_0h": 0.47791411042944787
+}

@@ -1,0 +1,46 @@
+{
+  "source_zip": "hackathon_artifacts (1).zip",
+  "generated_at": "2026-12-23T18:19:15+00:00",
+  "files": [
+    "ablation_report.json",
+    "backtest_savings.json",
+    "conformal_params.json",
+    "daily_90d.json",
+    "data_quality_report.json",
+    "feature_cols.json",
+    "feature_importance.csv",
+    "forecasts_14d.csv",
+    "hist_stats.json",
+    "holdout_actuals.json",
+    "inventory_plan.csv",
+    "local_validation_report.json",
+    "metrics_comparison.json",
+    "stress_test_kyzylorda.csv"
+  ],
+  "charts": [
+    "01_wape_comparison_dark_preview.png",
+    "01_wape_comparison_glass_transparent.png",
+    "02_forecast_interval_dark_preview.png",
+    "02_forecast_interval_glass_transparent.png",
+    "03_conformal_coverage_dark_preview.png",
+    "03_conformal_coverage_glass_transparent.png",
+    "04_ablation_stockout_dark_preview.png",
+    "04_ablation_stockout_glass_transparent.png",
+    "05_feature_importance_dark_preview.png",
+    "05_feature_importance_glass_transparent.png",
+    "06_backtest_savings_dark_preview.png",
+    "06_backtest_savings_glass_transparent.png",
+    "07_kyzylorda_stress_test_dark_preview.png",
+    "07_kyzylorda_stress_test_glass_transparent.png"
+  ],
+  "ml_models": [
+    "catboost_p50.cbm",
+    "categories_map.json",
+    "conformal_params.json",
+    "feature_cols.json",
+    "lgbm_p10.joblib",
+    "lgbm_p50.joblib",
+    "lgbm_p90.joblib",
+    "lgbm_point.joblib"
+  ]
+}

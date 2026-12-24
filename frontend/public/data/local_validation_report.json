@@ -1,0 +1,33 @@
+{
+  "is_local_stress_test": true,
+  "source_dataset": "kyzylorda_stress_test",
+  "weather_api_ok": true,
+  "coordinates": {
+    "lat": 44.8488,
+    "lon": 65.4823
+  },
+  "avg_temperature_in_features": true,
+  "scenarios": {
+    "comfort_20C": {
+      "temp_c": 20.0,
+      "precip_mm": 0.0,
+      "mean_forecast_qty": 1.3446,
+      "sum_forecast_qty": 6136.69
+    },
+    "kyzylorda_summer_heat": {
+      "temp_c": 41.6,
+      "precip_mm": 0.0,
+      "mean_forecast_qty": 1.3484,
+      "sum_forecast_qty": 6154.01
+    },
+    "kyzylorda_winter_frost": {
+      "temp_c": -11.7,
+      "precip_mm": 0.0,
+      "mean_forecast_qty": 1.3801,
+      "sum_forecast_qty": 6298.61
+    }
+  },
+  "heat_vs_comfort_pct": 0.28,
+  "frost_vs_comfort_pct": 2.64,
+  "disclaimer": "Это тест чувствительности модели к температуре Кызылорды (экстремальные значения из Open-Meteo), а не измерение точности на продажах локального магазина."
+}

@@ -1,0 +1,81 @@
+{
+  "disclaimer": "Сценарная модель на допущениях (цена, стартовый остаток и срок годности условные)",
+  "assumptions": {
+    "gross_margin": 0.2,
+    "assumed_unit_price_kzt": 500.0,
+    "shelf_life_days": 5,
+    "lead_time_days": 1,
+    "safety_mult": 0.5,
+    "price_is_assumed": true,
+    "stock_is_assumed": true
+  },
+  "horizon_days": 14,
+  "n_series": 326,
+  "naive_ma7": {
+    "sold_units": 6550.22,
+    "stockout_units": 136.2,
+    "expired_units": 30.11,
+    "waste_loss_kzt": 12044.57,
+    "stockout_loss_kzt": 13619.5,
+    "total_loss_kzt": 25664.07
+  },
+  "qor_policy": {
+    "sold_units": 6637.16,
+    "stockout_units": 49.26,
+    "expired_units": 41.18,
+    "waste_loss_kzt": 16473.57,
+    "stockout_loss_kzt": 4925.83,
+    "total_loss_kzt": 21399.4
+  },
+  "net_savings_kzt": 4264.67,
+  "loss_reduction_pct": 16.62,
+  "waste_reduction_pct": -36.77,
+  "stockout_reduction_pct": 63.83,
+  "safety_mult_sensitivity": [
+    {
+      "safety_mult": 0.0,
+      "sold_units": 6609.73,
+      "stockout_units": 76.69,
+      "expired_units": 28.41,
+      "waste_loss_kzt": 11362.39,
+      "stockout_loss_kzt": 7669.18,
+      "total_loss_kzt": 19031.57
+    },
+    {
+      "safety_mult": 0.25,
+      "sold_units": 6626.39,
+      "stockout_units": 60.03,
+      "expired_units": 33.82,
+      "waste_loss_kzt": 13528.18,
+      "stockout_loss_kzt": 6003.32,
+      "total_loss_kzt": 19531.5
+    },
+    {
+      "safety_mult": 0.5,
+      "sold_units": 6637.16,
+      "stockout_units": 49.26,
+      "expired_units": 41.18,
+      "waste_loss_kzt": 16473.57,
+      "stockout_loss_kzt": 4925.83,
+      "total_loss_kzt": 21399.4
+    },
+    {
+      "safety_mult": 0.75,
+      "sold_units": 6644.9,
+      "stockout_units": 41.52,
+      "expired_units": 50.06,
+      "waste_loss_kzt": 20024.24,
+      "stockout_loss_kzt": 4151.61,
+      "total_loss_kzt": 24175.85
+    },
+    {
+      "safety_mult": 1.0,
+      "sold_units": 6650.28,
+      "stockout_units": 36.14,
+      "expired_units": 60.71,
+      "waste_loss_kzt": 24285.86,
+      "stockout_loss_kzt": 3613.84,
+      "total_loss_kzt": 27899.7
+    }
+  ]
+}

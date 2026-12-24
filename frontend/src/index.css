@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-from: #0B1020;
+  --bg-to: #111827;
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-bg-hover: rgba(255, 255, 255, 0.095);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  --glass-fallback-bg: rgba(17, 24, 39, 0.85);
+  --grid-line: rgba(255, 255, 255, 0.08);
+  --tooltip-bg: rgba(15, 23, 42, 0.78);
+  --pill-bg: rgba(255, 255, 255, 0.07);
+}
+
+html.light-frost {
+  --bg-from: #EEF2FF;
+  --bg-to: #E0F2FE;
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --glass-bg: rgba(255, 255, 255, 0.68);
+  --glass-bg-hover: rgba(255, 255, 255, 0.84);
+  --glass-border: rgba(15, 23, 42, 0.08);
+  --glass-shadow: 0 8px 32px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --glass-fallback-bg: rgba(255, 255, 255, 0.92);
+  --grid-line: rgba(15, 23, 42, 0.08);
+  --tooltip-bg: rgba(255, 255, 255, 0.88);
+  --pill-bg: rgba(15, 23, 42, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text-primary);
+  background: linear-gradient(135deg, var(--bg-from) 0%, var(--bg-to) 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Ambient Aurora Mesh with 3 slowly floating blurred spheres */
+.aurora-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.aurora-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(120px);
+  will-change: transform;
+}
+
+.aurora-cyan {
+  width: 520px;
+  height: 520px;
+  top: -120px;
+  left: -80px;
+  background: rgba(56, 189, 248, 0.22);
+  animation: floatOrb1 22s ease-in-out infinite alternate;
+}
+
+.aurora-indigo {
+  width: 560px;
+  height: 560px;
+  bottom: -140px;
+  right: -100px;
+  background: rgba(129, 140, 248, 0.20);
+  animation: floatOrb2 26s ease-in-out infinite alternate;
+}
+
+.aurora-amber {
+  width: 440px;
+  height: 440px;
+  top: 32%;
+  right: 22%;
+  background: rgba(251, 146, 60, 0.14);
+  animation: floatOrb3 28s ease-in-out infinite alternate;
+}
+
+@keyframes floatOrb1 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(80px, 60px) scale(1.08); }
+}
+
+@keyframes floatOrb2 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-90px, -50px) scale(1.1); }
+}
+
+@keyframes floatOrb3 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-60px, 70px) scale(0.95); }
+}
+
+/* Steppe Glass Card Surface (applied only to major containers for 60fps) */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  box-shadow: var(--glass-shadow);
+  transition: border-color 0.22s ease, background 0.22s ease, transform 0.22s ease;
+}
+
+.glass-card-hover:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .glass-card,
+  .glass-tooltip {
+    background: var(--glass-fallback-bg);
+  }
+}
+
+.glass-tooltip {
+  background: var(--tooltip-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+.glass-input {
+  background: var(--pill-bg);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  border-radius: 12px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.glass-input:focus {
+  border-color: #38BDF8;
+}
+
+.glass-input option {
+  background: #0F172A;
+  color: #F8FAFC;
+}
+
+html.light-frost .glass-input option {
+  background: #FFFFFF;
+  color: #0F172A;
+}
+
+.glow-btn-cyan {
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.32);
+}
+
+.glow-btn-emerald {
+  box-shadow: 0 0 22px rgba(52, 211, 153, 0.28);
+}
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.55);
+}

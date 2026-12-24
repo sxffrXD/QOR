@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.zip
+node_modules/
+frontend/node_modules/
+frontend/dist/
+data_raw/
+# Trained binary model weights & parquet checkpoints are extracted locally by scripts/prepare_data.py
+ml_runtime/models/*.joblib
+ml_runtime/models/*.cbm
+ml_runtime/checkpoints/*.parquet

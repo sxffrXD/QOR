@@ -1,0 +1,10 @@
+{
+  "target_coverage": 0.8,
+  "q_adj": 0.032412399876487204,
+  "raw_coverage_all": 0.7870289219982471,
+  "cal_coverage_all": 0.820333041191937,
+  "raw_coverage_uncensored": 0.7984165651644336,
+  "cal_coverage_uncensored": 0.8303897685749086,
+  "raw_mean_width": 1.265614311028331,
+  "cal_mean_width": 1.3301620886371142
+}
